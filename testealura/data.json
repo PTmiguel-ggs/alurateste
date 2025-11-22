@@ -1,0 +1,68 @@
+[
+{
+    "nome":"JavaScript",
+    "descrição":"O JS é a linguagem da web",
+    "ano":1995,
+    "link":"https://developer.mozilla.org/pt-br/docs/web/JavaScript"
+},
+{
+    "nome": "Python",
+    "descrição": "Python é uma linguagem de programação de alto nível, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte.",
+    "ano": 1991,
+    "link": "https://pt.wikipedia.org/wiki/Python"
+},
+{
+    "nome": "Java",
+    "descrição": "Java é uma linguagem de programação orientada a objetos, popular para o desenvolvimento de aplicações web e móveis (Android), conhecida por sua portabilidade através da JVM.",
+    "ano": 1995,
+    "link": "https://pt.wikipedia.org/wiki/Java_(linguagem_de_programação)"
+},
+{
+    "nome": "C#",
+    "descrição": "Desenvolvida pela Microsoft, C# é uma linguagem moderna, orientada a objetos e usada principalmente com o framework .NET para criar aplicações Windows, web e jogos.",
+    "ano": 2000,
+    "link": "https://pt.wikipedia.org/wiki/C_Sharp"
+},
+{
+    "nome": "C++",
+    "descrição": "Uma extensão da linguagem C, C++ é uma linguagem de propósito geral com recursos de programação de alto e baixo nível. É amplamente utilizada em softwares de sistema e jogos.",
+    "ano": 1985,
+    "link": "https://pt.wikipedia.org/wiki/C++"
+},
+{
+    "nome": "Go",
+    "descrição": "Criada pelo Google, Go (ou Golang) é uma linguagem de programação compilada e concorrente, projetada para ser simples, eficiente e confiável para programação do lado do servidor.",
+    "ano": 2009,
+    "link": "https://pt.wikipedia.org/wiki/Go_(linguagem_de_programação)"
+},
+{
+    "nome": "Swift",
+    "descrição": "Desenvolvida pela Apple, Swift é uma linguagem poderosa e intuitiva para criar aplicativos para iOS, Mac, Apple TV e Apple Watch. É conhecida por sua segurança e desempenho.",
+    "ano": 2014,
+    "link": "https://pt.wikipedia.org/wiki/Swift_(linguagem_de_programação)"
+},
+{
+    "nome": "Kotlin",
+    "descrição": "Kotlin é uma linguagem de programação moderna que roda na JVM. É a linguagem oficial para o desenvolvimento Android e é totalmente interoperável com Java.",
+    "ano": 2011,
+    "link": "https://pt.wikipedia.org/wiki/Kotlin_(linguagem_de_programação)"
+},
+{
+    "nome": "Rust",
+    "descrição": "Rust é uma linguagem de programação focada em segurança de memória e desempenho. É ideal para sistemas concorrentes e seguros, sendo uma alternativa moderna ao C++.",
+    "ano": 2010,
+    "link": "https://pt.wikipedia.org/wiki/Rust_(linguagem_de_programação)"
+},
+{
+    "nome": "TypeScript",
+    "descrição": "TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional. Ajuda a construir aplicações JavaScript em larga escala com mais segurança.",
+    "ano": 2012,
+    "link": "https://pt.wikipedia.org/wiki/TypeScript"
+},
+{
+    "nome": "PHP",
+    "descrição": "PHP é uma linguagem de script do lado do servidor amplamente utilizada para o desenvolvimento web, sendo a base de sistemas como o WordPress.",
+    "ano": 1995,
+    "link": "https://pt.wikipedia.org/wiki/PHP"
+}
+]
